@@ -1,0 +1,32 @@
+<?xml version='1.0' encoding='utf-8'?>
+<rss version="2.0"><channel><title>TechniGRL OTX Threat Intelligence Feed</title><link>https://otx.alienvault.com</link><description>Recent OTX Pulses published by Easter1751</description><item><title>Redwire's Ransomware Breach Notification of Stanley Black and Decker</title><link>https://otx.alienvault.com/pulse/6b34f6f97b92aeb725c50904</link><guid>6b34f6f97b92aeb725c50904</guid><description>
+Ransomware group Redwire's notification of the Stanley Black &amp; Decker incident.
+
+IOC Count: 3
+TLP: white
+Adversary: Redwire
+</description><pubDate>2026-12-30T12:20:36.918000</pubDate></item><item><title>Known Phishing Emails - End of 2026</title><link>https://otx.alienvault.com/pulse/6b32670b2853ebbf9e17faef</link><guid>6b32670b2853ebbf9e17faef</guid><description>
+Captured phishing email addresses.
+
+IOC Count: 31
+TLP: white
+Adversary: Multiple
+</description><pubDate>2026-12-30T12:13:28.359000</pubDate></item><item><title>Known Phishing Emails 14 Dec - 20 Dec</title><link>https://otx.alienvault.com/pulse/6b1fdf57a72475dc47794b1b</link><guid>6b1fdf57a72475dc47794b1b</guid><description>
+Various phishing email indicators
+
+IOC Count: 20
+TLP: white
+Adversary: Multiple
+</description><pubDate>2026-12-16T12:17:09.356000</pubDate></item><item><title>Redwire's Ransomware Breach Notification of Lifestance</title><link>https://otx.alienvault.com/pulse/6b11679c70f5968d7321a4c2</link><guid>6b11679c70f5968d7321a4c2</guid><description>
+These are the IOCs from the new ransomware group Redwire, as it relates to their notification to victims as listed in the data exfiltrated from Lifestance.
+
+IOC Count: 4
+TLP: white
+Adversary: Redwire
+</description><pubDate>2026-12-03T13:00:49.451000</pubDate></item><item><title>Known Phishing Emails 30 Nov - 6 Dec</title><link>https://otx.alienvault.com/pulse/6b0d77124341ab1e4b90def7</link><guid>6b0d77124341ab1e4b90def7</guid><description>
+Known phishing emails from various threat actors
+
+IOC Count: 17
+TLP: white
+Adversary: Multiple
+</description><pubDate>2026-12-02T20:49:12.986000</pubDate></item></channel></rss>
