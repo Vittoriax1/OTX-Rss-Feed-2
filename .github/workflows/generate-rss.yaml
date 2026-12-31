@@ -27,3 +27,13 @@ jobs:
           python generate_rss.py
           ls -la
 
+      - name: Commit RSS Feed
+        run: |
+          git config --global user.name "github-actions"
+          git config --global user.email "github-actions@github.com"
+
+          git add feed.xml
+
+          git diff --cached --quiet || git commit -m "Update RSS feed"
+
+          git push
