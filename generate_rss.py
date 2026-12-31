@@ -60,7 +60,7 @@ ET.SubElement(
 ET.SubElement(
     channel,
     "description"
-).text = "Recent OTX Pulses published by Easter1751"
+).text = "Recent OTX Pulses published by TechniGRL"
 
 for pulse in all_pulses:
 
@@ -68,7 +68,7 @@ for pulse in all_pulses:
 
     pulse_id = pulse.get("id", "")
     pulse_name = pulse.get("name", "Untitled Pulse")
-    pulse_description = pulse.get("description", "")
+    pulse_description = pulse.get("description") or "No description provided."
     pulse_link = f"https://otx.alienvault.com/pulse/{pulse_id}"
 
     ET.SubElement(item, "title").text = pulse_name
@@ -79,7 +79,7 @@ for pulse in all_pulses:
         f"{pulse_description}\n\n"
         f"IOC Count: {pulse.get('indicator_count', 0)}\n"
         f"TLP: {pulse.get('TLP', 'Unknown')}\n"
-        f"Adversary: {pulse.get('adversary', 'N/A')}\n\n"
+        f"Adversary: {pulse.get("adversary") or "Unknown"}\n\n"
         f"View Pulse:\n{pulse_link}"
     )
 
