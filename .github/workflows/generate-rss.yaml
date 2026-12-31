@@ -25,3 +25,5 @@ jobs:
           OTX_API_KEY: ${{ secrets.OTX_API_KEY }}
         run: |
           python generate_rss.py
+          ls -la
+
