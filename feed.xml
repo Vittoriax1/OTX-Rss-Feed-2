@@ -78,7 +78,7 @@ https://otx.alienvault.com/pulse/6b0d77124341ab1e4b90def7</description>
             <title>NMap Scripting Engine Scan - Port 443</title>
             <link>https://otx.alienvault.com/pulse/6ae0e7faf1931189c26c088d</link>
             <guid>6ae0e7faf1931189c26c088d</guid>
-            <description>
+            <description>No description provided.
 
 IOC Count: 0
 TLP: white
@@ -92,7 +92,7 @@ https://otx.alienvault.com/pulse/6ae0e7faf1931189c26c088d</description>
             <title>Known Phishing Emails 23 Nov - 29 Nov</title>
             <link>https://otx.alienvault.com/pulse/6b046407b9575bb67ef9e137</link>
             <guid>6b046407b9575bb67ef9e137</guid>
-            <description>
+            <description>No description provided.
 
 IOC Count: 1
 TLP: white
@@ -134,7 +134,7 @@ https://otx.alienvault.com/pulse/6af1bb57b5c2b386ede8b694</description>
             <title>Known Phishing Emails 2 Nov - 8 Nov</title>
             <link>https://otx.alienvault.com/pulse/6ae88197d4f8aa772bc2b62f</link>
             <guid>6ae88197d4f8aa772bc2b62f</guid>
-            <description>
+            <description>No description provided.
 
 IOC Count: 23
 TLP: white
@@ -152,7 +152,7 @@ https://otx.alienvault.com/pulse/6ae88197d4f8aa772bc2b62f</description>
 
 IOC Count: 57
 TLP: white
-Adversary: 
+Adversary: Unknown
 
 View Pulse:
 https://otx.alienvault.com/pulse/6adf3fb33dfb3fb13fc3b38f</description>
