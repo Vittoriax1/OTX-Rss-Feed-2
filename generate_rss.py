@@ -64,6 +64,7 @@ Adversary: {pulse.get('adversary', 'N/A')}
     if modified:
         ET.SubElement(item, "pubDate").text = modified
 
+
 tree = ET.ElementTree(rss)
 
 with open("feed.xml", "wb") as f:
@@ -74,3 +75,5 @@ with open("feed.xml", "wb") as f:
     )
 
 print("RSS feed generated successfully.")
+print("feed.xml written")
+
